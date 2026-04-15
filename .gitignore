@@ -1,0 +1,12 @@
+/vendor/
+/node_modules/
+/workbench/
+/llm/
+.phpunit.result.cache
+.env
+composer.lock
+*.cache
+.context/
+.DS_Store
+llm-prep.txt
+llm-package.txt
